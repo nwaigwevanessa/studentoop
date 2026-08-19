@@ -22,7 +22,9 @@ return Age;
 void displayStudentinfo(){
 cout<< "I am "<<Complextion<<" in complextion and " << Age<<" years old."<<endl;
 };
-
+void great(){
+    cout<<Name<<"!welcome"<<endl;
+}
 };
 class Graduate:public Student{
 private:
